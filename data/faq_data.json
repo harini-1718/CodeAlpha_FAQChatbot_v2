@@ -1,0 +1,126 @@
+[
+  {
+    "question": "What is NLP?",
+    "answer": "NLP stands for Natural Language Processing. It is a field of Artificial Intelligence that helps computers understand, interpret, and generate human language, such as English or Hindi, in both text and speech form."
+  },
+  {
+    "question": "What are the types of NLP?",
+    "answer": "NLP is generally divided into two types: Natural Language Understanding (NLU), which focuses on comprehending the meaning of text or speech, and Natural Language Generation (NLG), which focuses on producing human-like text or speech as output."
+  },
+  {
+    "question": "What is the difference between NLU and NLG?",
+    "answer": "NLU (Natural Language Understanding) is about a machine comprehending human language input, such as understanding intent or meaning. NLG (Natural Language Generation) is about a machine producing human-like language output, such as generating a summary or a response."
+  },
+  {
+    "question": "What are some real-world applications of NLP?",
+    "answer": "Common real-world applications of NLP include chatbots and virtual assistants, machine translation (like Google Translate), sentiment analysis, spam email detection, speech recognition, text summarization, and search engines."
+  },
+  {
+    "question": "What is tokenization in NLP?",
+    "answer": "Tokenization is the process of splitting text into smaller units, called tokens, such as words or sentences, so that a program can analyze the text more easily."
+  },
+  {
+    "question": "What is the difference between word tokenization and sentence tokenization?",
+    "answer": "Word tokenization splits text into individual words, while sentence tokenization splits a larger text into individual sentences. Word tokenization is used before deeper analysis like counting words, while sentence tokenization is used to understand sentence-level structure."
+  },
+  {
+    "question": "What are stopwords?",
+    "answer": "Stopwords are common words such as 'the', 'is', 'a', and 'an' that usually carry little meaningful information on their own. They are often removed during text preprocessing to help a model focus on more meaningful words."
+  },
+  {
+    "question": "What is stemming?",
+    "answer": "Stemming is the process of reducing a word to its root form by chopping off prefixes or suffixes, often using simple rules. For example, 'running', 'runs', and 'runner' might all be reduced to 'run'. Stemmed words are not always real dictionary words."
+  },
+  {
+    "question": "What is lemmatization?",
+    "answer": "Lemmatization is the process of reducing a word to its base dictionary form, called a lemma, using vocabulary and grammar rules. Unlike stemming, lemmatization always produces a real word, so 'better' would be lemmatized to 'good'."
+  },
+  {
+    "question": "What is the difference between stemming and lemmatization?",
+    "answer": "Stemming uses simple rule-based chopping and can produce non-words, while lemmatization uses a dictionary and grammar knowledge to produce real, meaningful base words. Lemmatization is generally more accurate but slower than stemming."
+  },
+  {
+    "question": "What is Part-of-Speech tagging?",
+    "answer": "Part-of-Speech (POS) tagging is the process of labeling each word in a sentence with its grammatical role, such as noun, verb, adjective, or adverb. It helps a model understand the grammatical structure of a sentence."
+  },
+  {
+    "question": "What is Named Entity Recognition?",
+    "answer": "Named Entity Recognition (NER) is an NLP technique that identifies and classifies key information in text into predefined categories, such as names of people, organizations, locations, dates, and monetary values."
+  },
+  {
+    "question": "What is sentiment analysis?",
+    "answer": "Sentiment analysis is an NLP technique used to determine the emotional tone of a piece of text, classifying it as positive, negative, or neutral. It is commonly used to analyze product reviews, social media posts, and customer feedback."
+  },
+  {
+    "question": "What is a bag of words model?",
+    "answer": "The Bag of Words model is a way of representing text as a collection of word counts or frequencies, ignoring grammar and word order. Each document is represented as a vector showing how many times each word appears."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It is a statistical measure used to evaluate how important a word is to a document within a larger collection of documents, giving less weight to common words and more weight to rare, distinctive ones."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity is a metric used to measure how similar two text vectors are, based on the cosine of the angle between them. A value close to 1 means the texts are very similar, while a value close to 0 means they are very different. It is commonly used in NLP to compare the meaning of two pieces of text."
+  },
+  {
+    "question": "What is word embedding?",
+    "answer": "Word embedding is a technique that represents words as dense numerical vectors in a continuous vector space, capturing semantic meaning so that similar words have similar vector representations. Popular examples include Word2Vec, GloVe, and FastText."
+  },
+  {
+    "question": "What is the difference between Bag of Words and word embeddings?",
+    "answer": "Bag of Words represents text as simple word counts and does not capture meaning or context, producing sparse, high-dimensional vectors. Word embeddings represent words as dense vectors that capture semantic relationships, so similar words end up close together in the vector space."
+  },
+  {
+    "question": "What is a language model?",
+    "answer": "A language model is a type of AI model trained to understand and predict human language, typically by learning the probability of a word or sequence of words given previous context. Examples range from simple n-gram models to advanced models like GPT and BERT."
+  },
+  {
+    "question": "What is NLTK?",
+    "answer": "NLTK (Natural Language Toolkit) is a Python library used for working with human language data. It provides tools for tokenization, stemming, lemmatization, part-of-speech tagging, parsing, and more, and is widely used for learning and research in NLP."
+  },
+  {
+    "question": "What is SpaCy?",
+    "answer": "SpaCy is a Python library for advanced Natural Language Processing, designed for production use. It provides fast, pre-trained pipelines for tasks like tokenization, part-of-speech tagging, named entity recognition, and dependency parsing."
+  },
+  {
+    "question": "What is the difference between NLTK and SpaCy?",
+    "answer": "NLTK is an academic, highly customizable NLP toolkit that is great for learning and research, offering many algorithms to choose from. SpaCy is designed for production use, offering faster performance and ready-to-use pre-trained pipelines, but with less low-level customization."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that simulates conversation with users, typically by matching user input to the most relevant predefined response, using rule-based logic, or by generating a response using a language model."
+  },
+  {
+    "question": "What are the types of chatbots?",
+    "answer": "Chatbots are generally divided into rule-based chatbots, which follow predefined patterns and decision trees, and AI-based chatbots, which use machine learning or NLP techniques like intent matching or language models to generate more flexible responses."
+  },
+  {
+    "question": "How does this FAQ chatbot find the right answer?",
+    "answer": "This chatbot cleans and tokenizes your question using NLTK, converts it into a TF-IDF vector, and compares it against all stored FAQ questions using cosine similarity. It then returns the answer to the closest matching question, as long as the similarity score is high enough."
+  },
+  {
+    "question": "What happens if the chatbot does not understand my question?",
+    "answer": "If your question does not closely match any FAQ in the dataset, based on the similarity score, the chatbot will honestly say it does not have an answer instead of guessing, and will suggest topics you can ask about."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of Artificial Intelligence where systems learn patterns from data and improve their performance on a task without being explicitly programmed with rules for every scenario."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers to automatically learn complex patterns and representations directly from large amounts of data."
+  },
+  {
+    "question": "What is the difference between AI, machine learning, and deep learning?",
+    "answer": "Artificial Intelligence (AI) is the broad field of making machines act intelligently. Machine Learning (ML) is a subset of AI where machines learn from data. Deep Learning is a further subset of ML that uses multi-layer neural networks to learn from large datasets."
+  },
+  {
+    "question": "What is Streamlit?",
+    "answer": "Streamlit is an open-source Python framework that lets developers quickly build and share interactive web apps for data science and machine learning projects with minimal code."
+  },
+  {
+    "question": "How do I run a Streamlit app?",
+    "answer": "You can run a Streamlit app by opening a terminal in the project folder and typing: streamlit run app.py"
+  }
+]
